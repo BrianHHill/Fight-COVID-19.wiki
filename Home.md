@@ -14,6 +14,12 @@ Shortages of N95 masks has created a need for different solutions, which can inv
 These assist with infection control, by allowing handles to be turned with something other than a hand.
 
 ## Category - Respiration Support
+Breathing (respiration) support comes in 2 main stages:
+1. preICU - breathing may be starting to be affected, creating shortness of breath (dyspnoea)- may be evident when in home isolation, or the patient may be progressed into a MAASH style field hospital adjacent to ICU facilities;
+2. ICU - when someone has deteriorated into Acute Respiratory Distress Syndrome, requiring ventilation to deliver sufficient O2 to keep them alive
+
+## COVID19 Respiration Issues:
+The COVID-19 virus is easily aerosolised, spreading via breath and air onto surfaces, creating infection risk for others (esp HCWs with limited PPE). Containing that risk is important. It's why infected people are encouraged to wear facemasks when in isolation.
 
 ### Adapted snorkels
 Ventilation support for less severe COVID-19 cases has been proven in Italy, using an adapted full face snorkel for O2 delivery and aerosolisation risk control, but requires 3d printed adaptors to interface with hospital ventilation systems. 
