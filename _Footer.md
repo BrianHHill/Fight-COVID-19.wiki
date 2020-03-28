@@ -1,0 +1,3 @@
+The COVIDCrisisHack is part of a larger set of capability development initiatives that we're working on with FLEDGE Innovation Labs, Assemblient and the Australian Innovation Leaders community.
+
+You can read more about it at [https://www.assemblient.com/news/2020/3/24/breathing-life-into-covid19-fight](https://www.assemblient.com/news/2020/3/24/breathing-life-into-covid19-fight) and [https://www.assemblient.com/news/2020/3/27/makerspaces-creating-impact-for-covid-19-ppe-and-healthcare-supply-chain](https://www.assemblient.com/news/2020/3/27/makerspaces-creating-impact-for-covid-19-ppe-and-healthcare-supply-chain)
