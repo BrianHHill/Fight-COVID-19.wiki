@@ -1,4 +1,4 @@
-# Welcome to the COVIDCrisisHack wiki!
+# Welcome to the Fight-COVID-19 wiki!
 
 We'll be using this to lay out design briefs for particular challenge items that we can see are needed to help scale innovation responses.
 
