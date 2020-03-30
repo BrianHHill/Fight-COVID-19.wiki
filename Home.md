@@ -7,8 +7,8 @@ We'll be using this to lay out design briefs for particular challenge items that
 ### FaceShields
 HealthCareWorkers (HCWs) are facing critical PPE shortages. There are a range of emerging designs for infection control face shields, using 3D prints for the forehead supports and mask stiffening, for holding acetate shields. 
 
-### N95 Mask equivalents
-Shortages of N95 masks has created a need for different solutions, which can involve a 3D print capable of using removable + replaceable filters.
+### Aerosol control booths
+Intubation Box works by sitting over the head and shoulders of a patient as they are intubated by a provider. The box acts as a protective shield between the patient and medical staff, thereby hopefully minimizing the medical staff’s exposure to Coronavirus (COVID-19).
 
 ### Door openers
 These assist with infection control, by allowing handles to be turned with something other than a hand.
